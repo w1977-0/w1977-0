@@ -104,11 +104,11 @@ A consolidated index of educational, reading, and tooling references — with up
 ## 今日一言
 
 <!-- DAILY-QUOTE:START -->
-> 飞往成都里的纸飞机啊，童谣传唱在河边杨柳。
+> 你余生未来可以都交给我保管。
 >
-> —— 我的纸飞机
+> —— 人生路漫漫 · 徐重来
 >
-> *更新时间：2026-11-29 15:07（北京时间）*
+> *更新时间：2026-11-30 15:56（北京时间）*
 <!-- DAILY-QUOTE:END -->
 
 ## 正在学习的工具
