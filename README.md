@@ -104,11 +104,11 @@ A consolidated index of educational, reading, and tooling references — with up
 ## 今日一言
 
 <!-- DAILY-QUOTE:START -->
-> 你余生未来可以都交给我保管。
+> 人生在世何其痛苦，所以咖啡至少该甜一点。
 >
-> —— 人生路漫漫 · 徐重来
+> —— 我的青春恋爱物语果然有问题
 >
-> *更新时间：2026-11-30 15:56（北京时间）*
+> *更新时间：2026-12-01 23:52（北京时间）*
 <!-- DAILY-QUOTE:END -->
 
 ## 正在学习的工具
