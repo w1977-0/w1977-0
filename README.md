@@ -104,11 +104,11 @@ A consolidated index of educational, reading, and tooling references — with up
 ## 今日一言
 
 <!-- DAILY-QUOTE:START -->
-> 人生在世何其痛苦，所以咖啡至少该甜一点。
+> 喜欢的人喜欢别人不是很正常吗。
 >
-> —— 我的青春恋爱物语果然有问题
+> —— 四月是你的谎言
 >
-> *更新时间：2026-12-01 23:52（北京时间）*
+> *更新时间：2026-12-03 05:34（北京时间）*
 <!-- DAILY-QUOTE:END -->
 
 ## 正在学习的工具
