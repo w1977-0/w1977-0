@@ -104,11 +104,11 @@ A consolidated index of educational, reading, and tooling references — with up
 ## 今日一言
 
 <!-- DAILY-QUOTE:START -->
-> 喜欢的人喜欢别人不是很正常吗。
+> 我知道的，终有一天我们会在这个光辉璀璨的时代重逢。
 >
-> —— 四月是你的谎言
+> —— 幻书启世录 · 阿斯特莉亚
 >
-> *更新时间：2026-12-03 05:34（北京时间）*
+> *更新时间：2026-12-04 08:56（北京时间）*
 <!-- DAILY-QUOTE:END -->
 
 ## 正在学习的工具
