@@ -104,11 +104,11 @@ A consolidated index of educational, reading, and tooling references — with up
 ## 今日一言
 
 <!-- DAILY-QUOTE:START -->
-> 强大使人快乐。
+> 当法律不再是人民的武器之时，武器将会成为人民的法律。
 >
-> —— 一拳超人
+> —— 洛谷用户 · AC_love
 >
-> *更新时间：2026-12-05 15:28（北京时间）*
+> *更新时间：2026-12-06 15:15（北京时间）*
 <!-- DAILY-QUOTE:END -->
 
 ## 正在学习的工具
