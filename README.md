@@ -104,11 +104,11 @@ A consolidated index of educational, reading, and tooling references — with up
 ## 今日一言
 
 <!-- DAILY-QUOTE:START -->
-> 李白如今已仙去，月在青天几圆缺？
+> 好好学习，天天向上。
 >
-> —— 把酒对月歌 · 唐寅
+> —— 毛主席语录 · 毛泽东
 >
-> *更新时间：2026-12-09 19:02（北京时间）*
+> *更新时间：2026-12-10 22:16（北京时间）*
 <!-- DAILY-QUOTE:END -->
 
 ## 正在学习的工具
