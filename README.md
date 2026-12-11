@@ -104,11 +104,11 @@ A consolidated index of educational, reading, and tooling references — with up
 ## 今日一言
 
 <!-- DAILY-QUOTE:START -->
-> 好好学习，天天向上。
+> 别让她们说你该知足，只有你知道什么是你的幸福。
 >
-> —— 毛主席语录 · 毛泽东
+> —— 二十二 · 陶喆
 >
-> *更新时间：2026-12-10 22:16（北京时间）*
+> *更新时间：2026-12-11 22:53（北京时间）*
 <!-- DAILY-QUOTE:END -->
 
 ## 正在学习的工具
