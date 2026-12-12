@@ -104,11 +104,11 @@ A consolidated index of educational, reading, and tooling references — with up
 ## 今日一言
 
 <!-- DAILY-QUOTE:START -->
-> 别让她们说你该知足，只有你知道什么是你的幸福。
+> 我真想拉起你的手，逃向初晴的天空和田野，不畏縮也不回顧。
 >
-> —— 二十二 · 陶喆
+> —— 原创 · Hasty
 >
-> *更新时间：2026-12-11 22:53（北京时间）*
+> *更新时间：2026-12-12 22:39（北京时间）*
 <!-- DAILY-QUOTE:END -->
 
 ## 正在学习的工具
