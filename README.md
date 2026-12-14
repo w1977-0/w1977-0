@@ -104,11 +104,11 @@ A consolidated index of educational, reading, and tooling references — with up
 ## 今日一言
 
 <!-- DAILY-QUOTE:START -->
-> 我珍惜一路真心的相逢，感恩命运的温柔。
+> 云中谁寄锦书来，雁字回时，月满西楼。
 >
-> —— 岁月如笔写春秋 · 日月同辉
+> —— 一剪梅·红藕香残玉簟秋 · 李清照
 >
-> *更新时间：2026-12-13 21:10（北京时间）*
+> *更新时间：2026-12-14 21:51（北京时间）*
 <!-- DAILY-QUOTE:END -->
 
 ## 正在学习的工具
