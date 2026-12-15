@@ -104,11 +104,11 @@ A consolidated index of educational, reading, and tooling references — with up
 ## 今日一言
 
 <!-- DAILY-QUOTE:START -->
-> 云中谁寄锦书来，雁字回时，月满西楼。
+> 人生三大错觉，我能反杀，下一发能出金，她喜欢我。
 >
-> —— 一剪梅·红藕香残玉簟秋 · 李清照
+> —— 现实 · 林清凝
 >
-> *更新时间：2026-12-14 21:51（北京时间）*
+> *更新时间：2026-12-16 03:24（北京时间）*
 <!-- DAILY-QUOTE:END -->
 
 ## 正在学习的工具
