@@ -104,11 +104,11 @@ A consolidated index of educational, reading, and tooling references — with up
 ## 今日一言
 
 <!-- DAILY-QUOTE:START -->
-> 让这不会枯竭的完美之声响彻吧。
+> 所谓无底深渊，下去，也是前程万里。
 >
-> —— 機械の声 · V.I.P
+> —— 素履之往 · 木心
 >
-> *更新时间：2026-12-16 19:40（北京时间）*
+> *更新时间：2026-12-17 13:38（北京时间）*
 <!-- DAILY-QUOTE:END -->
 
 ## 正在学习的工具
