@@ -104,11 +104,11 @@ A consolidated index of educational, reading, and tooling references — with up
 ## 今日一言
 
 <!-- DAILY-QUOTE:START -->
-> 敢于向黑暗宣战的人，心里必须充满光明。
+> 明明就在那里，却不被任何人注意到，那就是我。
 >
-> —— 查理九世 · 雷欧幻像
+> —— 久保同学不放过我 · 雪森宁宁
 >
-> *更新时间：2026-12-18 13:03（北京时间）*
+> *更新时间：2026-12-19 12:55（北京时间）*
 <!-- DAILY-QUOTE:END -->
 
 ## 正在学习的工具
