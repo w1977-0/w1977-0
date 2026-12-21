@@ -104,11 +104,11 @@ A consolidated index of educational, reading, and tooling references — with up
 ## 今日一言
 
 <!-- DAILY-QUOTE:START -->
-> 幸运的人一生都在被童年治愈，不幸的人一生都在治愈童年。
+> 易求无价宝，难得有心郎。
 >
-> —— 阿尔弗雷德·阿德勒
+> —— 赠邻女 / 寄李亿员外 · 鱼玄机
 >
-> *更新时间：2026-12-20 12:45（北京时间）*
+> *更新时间：2026-12-21 13:17（北京时间）*
 <!-- DAILY-QUOTE:END -->
 
 ## 正在学习的工具
