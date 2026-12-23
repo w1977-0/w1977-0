@@ -104,11 +104,11 @@ A consolidated index of educational, reading, and tooling references — with up
 ## 今日一言
 
 <!-- DAILY-QUOTE:START -->
-> 既然没有终点，那在何处又何妨呢。
+> 今夜雾蒙蒙。
 >
-> —— 异度侵入
+> —— 你有没有真的爱过我 · 廖伟志
 >
-> *更新时间：2026-12-22 14:32（北京时间）*
+> *更新时间：2026-12-23 13:49（北京时间）*
 <!-- DAILY-QUOTE:END -->
 
 ## 正在学习的工具
