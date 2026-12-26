@@ -104,11 +104,11 @@ A consolidated index of educational, reading, and tooling references — with up
 ## 今日一言
 
 <!-- DAILY-QUOTE:START -->
-> 我和你，可以做朋友吗？
+> 反正年纪还小，日子还长，那就一边生活，一边期待吧。
 >
-> —— 声の形
+> —— 互联网 · 佚名
 >
-> *更新时间：2026-12-25 13:44（北京时间）*
+> *更新时间：2026-12-26 13:39（北京时间）*
 <!-- DAILY-QUOTE:END -->
 
 ## 正在学习的工具
