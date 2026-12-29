@@ -104,11 +104,11 @@ A consolidated index of educational, reading, and tooling references — with up
 ## 今日一言
 
 <!-- DAILY-QUOTE:START -->
-> 我的面包！
+> 哭也不会改变什么，这个世界从来不会对任何人温柔。
 >
-> —— Clannad
+> —— 黑执事
 >
-> *更新时间：2026-12-28 13:59（北京时间）*
+> *更新时间：2026-12-29 14:55（北京时间）*
 <!-- DAILY-QUOTE:END -->
 
 ## 正在学习的工具
