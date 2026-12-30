@@ -104,11 +104,11 @@ A consolidated index of educational, reading, and tooling references — with up
 ## 今日一言
 
 <!-- DAILY-QUOTE:START -->
-> 哭也不会改变什么，这个世界从来不会对任何人温柔。
+> 哲学是世界观和方法论的统一。
 >
-> —— 黑执事
+> —— 辩证唯物主义 · 马克思主义哲学
 >
-> *更新时间：2026-12-29 14:55（北京时间）*
+> *更新时间：2026-12-30 13:59（北京时间）*
 <!-- DAILY-QUOTE:END -->
 
 ## 正在学习的工具
