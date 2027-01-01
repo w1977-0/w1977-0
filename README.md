@@ -104,11 +104,11 @@ A consolidated index of educational, reading, and tooling references — with up
 ## 今日一言
 
 <!-- DAILY-QUOTE:START -->
-> 你害怕的每一个鬼都是别人朝思暮想却无法见到的人。
+> 后来啊，风停了，夏天结束了，我不再喜欢你了。
 >
-> —— 网易云 · WhatcanIsayR
+> —— 网易云 · 网易云用户
 >
-> *更新时间：2026-12-31 14:00（北京时间）*
+> *更新时间：2027-01-01 14:34（北京时间）*
 <!-- DAILY-QUOTE:END -->
 
 ## 正在学习的工具
