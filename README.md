@@ -104,11 +104,11 @@ A consolidated index of educational, reading, and tooling references — with up
 ## 今日一言
 
 <!-- DAILY-QUOTE:START -->
-> 后来啊，风停了，夏天结束了，我不再喜欢你了。
+> 凡是不赚钱的都说自己在创业。
 >
-> —— 网易云 · 网易云用户
+> —— 生活 · 安安
 >
-> *更新时间：2027-01-01 14:34（北京时间）*
+> *更新时间：2027-01-02 13:52（北京时间）*
 <!-- DAILY-QUOTE:END -->
 
 ## 正在学习的工具
